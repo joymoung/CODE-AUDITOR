@@ -1,0 +1,6 @@
+{
+  "name": "Code Auditor",
+  "description": "An AI-powered code auditing and modification tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
